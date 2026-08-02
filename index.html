@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malak Alaa Mohamed | AI Engineer & Agentic Systems Specialist</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Portfolio of Malak Alaa Mohamed - AI Engineer specializing in Computer Vision, Agentic Workflows (LangGraph/MCP), Deep Learning, and Cloud MLOps.">
+  <meta name="keywords" content="Malak Alaa, AI Engineer, Computer Vision, Agentic AI, LangGraph, SAM-2, YOLO, PyTorch, MLOps, Cairo Egypt">
+  <meta name="author" content="Malak Alaa Mohamed">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Malak Alaa Mohamed | AI Engineer Portfolio">
+  <meta property="og:description" content="AI Engineer specializing in Agentic Workflows, Computer Vision, and Cloud MLOps. Explore interactive demos and technical projects.">
+  <meta property="og:type" content="website">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Canvas Background for Interactive Neural Network Particle Effect -->
+  <canvas id="neural-canvas"></canvas>
+
+  <!-- Navigation Bar -->
+  <header class="navbar-container">
+    <nav class="navbar glass">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-accent">&lt;</span>Malak<span class="logo-highlight">.AI</span><span class="logo-accent">/&gt;</span>
+      </a>
+      
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#demos" class="nav-link badge-link"><i class="fa-solid fa-flask"></i> Demos</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#publications" class="nav-link">Publications</a></li>
+        <li><a href="#certifications" class="nav-link">Certificates</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn-icon" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon" id="theme-icon"></i>
+        </button>
+        <a href="https://docs.google.com/document/d/17u-4mIO0RpXJbKDZyb9JHQlyvmeFQ3-h/edit?usp=sharing&ouid=107271047444058788011&rtpof=true&sd=true" target="_blank" rel="noopener" class="btn btn-primary">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> Resume
+        </a>
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle Navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content Wrap -->
+  <main>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        
+        <div class="hero-badge-wrap">
+          <span class="status-dot"></span>
+          <span class="badge-text">Available for AI Engineering & Research Roles</span>
+        </div>
+
+        <h1 class="hero-title">
+          Architecting <span class="gradient-text">Agentic AI</span> & <br>
+          <span class="gradient-text-alt">Computer Vision</span> Systems
+        </h1>
+
+        <p class="hero-subtitle">
+          High-achieving AI Engineer with expertise in Multi-Agent Orchestration (LangGraph, MCP), 
+          Cross-Modal Attention Transformers, and Production Cloud MLOps on AWS.
+        </p>
+
+        <!-- Call to Action Buttons -->
+        <div class="hero-cta-group">
+          <a href="#demos" class="btn btn-primary btn-lg">
+            <i class="fa-solid fa-play"></i> Try Interactive Demos
+          </a>
+          <a href="#projects" class="btn btn-secondary btn-lg">
+            <i class="fa-solid fa-cubes"></i> View Technical Projects
+          </a>
+          <a href="#contact" class="btn btn-outline btn-lg">
+            <i class="fa-solid fa-paper-plane"></i> Contact Me
+          </a>
+        </div>
+
+        <!-- Social Quick Links -->
+        <div class="hero-socials">
+          <a href="mailto:loka.lolo2004@gmail.com" title="Email" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" title="LinkedIn" class="social-icon"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://github.com" target="_blank" rel="noopener" title="GitHub" class="social-icon"><i class="fa-brands fa-github"></i></a>
+          <a href="https://scholar.google.com" target="_blank" rel="noopener" title="Google Scholar" class="social-icon"><i class="fa-solid fa-graduation-cap"></i></a>
+          <a href="https://orcid.org" target="_blank" rel="noopener" title="ORCID" class="social-icon"><i class="fa-brands fa-orcid"></i></a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- INTERACTIVE DEMOS PLAYGROUND (HIGHLIGHT FEATURE) -->
+    <section id="demos" class="section demos-section">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag"><i class="fa-solid fa-microchip"></i> Live Interactive Playground</span>
+          <h2 class="section-title">Experience <span class="gradient-text">My AI Systems</span> in Action</h2>
+          <p class="section-subtitle">Simulate real production agentic execution graphs and explainable computer vision pipelines built by Malak.</p>
+        </div>
+
+        <div class="demo-tabs-nav">
+          <button class="demo-tab-btn active" data-tab="agent-sim">
+            <i class="fa-solid fa-diagram-project"></i> LangGraph Agent Sandbox (Self-Healing Code)
+          </button>
+          <button class="demo-tab-btn" data-tab="vision-sim">
+            <i class="fa-solid fa-eye"></i> Explainable CV & SIFT Attention Inspector
+          </button>
+        </div>
+
+        <!-- TAB 1: LANGGRAPH AGENT SIMULATOR -->
+        <div class="demo-tab-content active" id="agent-sim">
+          <div class="simulator-card glass">
+            <div class="simulator-header">
+              <div class="sim-title">
+                <i class="fa-solid fa-robot text-accent"></i> 
+                <span>Multi-Agent LangGraph Execution: Self-Healing Code & Research Loop</span>
+              </div>
+              <div class="sim-controls">
+                <button class="btn btn-sm btn-primary" id="run-agent-btn">
+                  <i class="fa-solid fa-play"></i> Trigger Agent Graph
+                </button>
+                <button class="btn btn-sm btn-outline" id="reset-agent-btn">
+                  <i class="fa-solid fa-rotate-right"></i> Reset
+                </button>
+              </div>
+            </div>
+
+            <div class="simulator-body">
+              <!-- Graph Flow Visualization -->
+              <div class="agent-nodes-grid">
+                <div class="agent-node" id="node-user-intent">
+                  <div class="node-icon"><i class="fa-solid fa-user-gear"></i></div>
+                  <div class="node-name">1. Intent Router (MCP)</div>
+                  <div class="node-status">Standby</div>
+                </div>
+
+                <div class="agent-node" id="node-planner">
+                  <div class="node-icon"><i class="fa-solid fa-brain"></i></div>
+                  <div class="node-name">2. Research & Plan</div>
+                  <div class="node-status">Standby</div>
+                </div>
+
+                <div class="agent-node" id="node-codewriter">
+                  <div class="node-icon"><i class="fa-solid fa-code"></i></div>
+                  <div class="node-name">3. CodeWriter Agent</div>
+                  <div class="node-status">Standby</div>
+                </div>
+
+                <div class="agent-node" id="node-sandbox">
+                  <div class="node-icon"><i class="fa-solid fa-terminal"></i></div>
+                  <div class="node-name">4. Sandboxed Test Runner</div>
+                  <div class="node-status">Standby</div>
+                </div>
+
+                <div class="agent-node" id="node-hitl">
+                  <div class="node-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                  <div class="node-name">5. HITL Manager Checkpoint</div>
+                  <div class="node-status">Standby</div>
+                </div>
+              </div>
+
+              <!-- Live Execution Terminal Log -->
+              <div class="terminal-container">
+                <div class="terminal-header">
+                  <span class="term-dot red"></span>
+                  <span class="term-dot yellow"></span>
+                  <span class="term-dot green"></span>
+                  <span class="term-title">LangSmith Telemetry & State Tracing Stream</span>
+                </div>
+                <div class="terminal-logs" id="agent-terminal-logs">
+                  <div class="log-line info">[System] LangGraph MemorySaver Checkpointer initialized.</div>
+                  <div class="log-line info">[System] Ready to trigger autonomous multi-agent graph simulation...</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: EXPLAINABLE CV & ATTENTION INSPECTOR -->
+        <div class="demo-tab-content" id="vision-sim">
+          <div class="simulator-card glass">
+            <div class="simulator-header">
+              <div class="sim-title">
+                <i class="fa-solid fa-bullseye text-accent"></i>
+                <span>EcoTexture & TimeLens: Hybrid Cross-Attention Visual Inspector</span>
+              </div>
+              <div class="vision-mode-selector">
+                <label>Visualization Overlay:</label>
+                <button class="btn btn-sm mode-btn active" data-mode="rgb">Original RGB</button>
+                <button class="btn btn-sm mode-btn" data-mode="sift">SIFT Keypoints</button>
+                <button class="btn btn-sm mode-btn" data-mode="gradcam">GradCAM Heatmap</button>
+                <button class="btn btn-sm mode-btn" data-mode="cross">Cross-Attention Mask</button>
+              </div>
+            </div>
+
+            <div class="simulator-body vision-body-layout">
+              <div class="vision-canvas-wrap">
+                <canvas id="vision-demo-canvas" width="500" height="350"></canvas>
+                <div class="canvas-overlay-label" id="vision-overlay-label">Mode: Original Input Artifact</div>
+              </div>
+
+              <div class="vision-info-panel">
+                <h4>Pipeline Architecture & Analysis</h4>
+                <div class="pipeline-step">
+                  <span class="step-num">01</span>
+                  <div>
+                    <strong>Backbone Feature Extraction:</strong>
+                    <p>EfficientNetB0 deep representations fused with SIFT scale-invariant texture descriptors.</p>
+                  </div>
+                </div>
+                <div class="pipeline-step">
+                  <span class="step-num">02</span>
+                  <div>
+                    <strong>Cross-Attention Fusion:</strong>
+                    <p>Dynamically weighs local micro-textures (SIFT) against global semantic features.</p>
+                  </div>
+                </div>
+                <div class="pipeline-step">
+                  <span class="step-num">03</span>
+                  <div>
+                    <strong>FAISS Vector Search Verification:</strong>
+                    <p>31,000+ high-dimensional embeddings searched in sub-millisecond latency.</p>
+                  </div>
+                </div>
+
+                <div class="metric-box">
+                  <div class="m-val text-gradient">98.4%</div>
+                  <div class="m-lbl">Classification Confidence</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ABOUT & EDUCATION SECTION -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="grid-2-col">
+
+          <div class="about-text-content">
+            <span class="section-tag"><i class="fa-solid fa-user-astronaut"></i> Biography & Background</span>
+            <h2 class="section-title">Engineering Next-Gen <span class="gradient-text">Intelligent Systems</span></h2>
+            
+            <p class="about-description">
+              I am a high-achieving AI Engineer graduating with a B.Sc. in Artificial Intelligence from Capital University 
+              (formerly Helwan University), Cairo. My passion lies at the intersection of <strong>Computer Vision, Autonomous Agent Workflows, and Production Cloud MLOps</strong>.
+            </p>
+            <p class="about-description">
+              From engineering Cross-Attention hybrid architectures for 98% museum artifact recognition to designing multi-agent 
+              self-healing code systems and state-aware B2B sales agents in LangGraph, I focus on delivering scalable, robust, 
+              and explainable AI solutions.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <i class="fa-solid fa-graduation-cap text-accent"></i>
+                <div>
+                  <strong>B.Sc. in Artificial Intelligence</strong>
+                  <p>Capital University (Helwan Univ) • 2022 – 06/2026</p>
+                  <span class="badge-honors">GPA: 3.71 / 4.00 — Excellent with Honor</span>
+                </div>
+              </div>
+
+              <div class="highlight-item">
+                <i class="fa-solid fa-book-open text-accent"></i>
+                <div>
+                  <strong>Relevant Coursework</strong>
+                  <p>Digital Image Processing, Computer Vision, Deep Learning, Neural Networks, Pattern Recognition.</p>
+                </div>
+              </div>
+
+              <div class="highlight-item">
+                <i class="fa-solid fa-language text-accent"></i>
+                <div>
+                  <strong>Multilingual Proficiency</strong>
+                  <p>Arabic (Native), English (Fluent), French (Upper-Intermediate / DELF B2)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Code Snippet Box / Profile Card -->
+          <div class="about-card-side glass">
+            <div class="card-top-bar">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="card-filename">malak_profile.py</span>
+            </div>
+            <pre class="code-block"><code><span class="keyword">class</span> <span class="class-name">AIEngineer</span>:
+    <span class="keyword">def</span> <span class="func-name">__init__</span>(self):
+        self.name = <span class="string">"Malak Alaa Mohamed"</span>
+        self.location = <span class="string">"Cairo, Egypt"</span>
+        self.gpa = <span class="number">3.71</span>
+        self.specializations = [
+            <span class="string">"Computer Vision (YOLO/SAM-2/FAISS)"</span>,
+            <span class="string">"Agentic AI (LangGraph/HITL/MCP)"</span>,
+            <span class="string">"Cloud MLOps (AWS/Docker/LangSmith)"</span>
+        ]
+
+    <span class="keyword">def</span> <span class="func-name">get_mission</span>(self):
+        <span class="keyword">return</span> <span class="string">"Architecting scalable, explainable, and autonomous production AI pipelines."</span>
+
+<span class="comment"># Instantiate Engineer</span>
+malak = AIEngineer()
+print(malak.get_mission())</code></pre>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- TECHNICAL SKILLS MATRIX -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag"><i class="fa-solid fa-layer-group"></i> Technical Core</span>
+          <h2 class="section-title">Skills & <span class="gradient-text">Technology Stack</span></h2>
+          <p class="section-subtitle">Comprehensive toolkit spanning agentic frameworks, computer vision libraries, deep learning, cloud, and MLOps.</p>
+        </div>
+
+        <div class="skills-filter-nav">
+          <button class="skill-filter-btn active" data-filter="all">All Skills</button>
+          <button class="skill-filter-btn" data-filter="agentic">Agentic AI & Orchestration</button>
+          <button class="skill-filter-btn" data-filter="vision">Computer Vision</button>
+          <button class="skill-filter-btn" data-filter="ml">Deep Learning & MLOps</button>
+          <button class="skill-filter-btn" data-filter="languages">Languages & Cloud</button>
+        </div>
+
+        <div class="skills-grid">
+          
+          <!-- Agentic AI -->
+          <div class="skill-card glass" data-category="agentic">
+            <div class="skill-card-header">
+              <i class="fa-solid fa-diagram-project skill-icon text-accent"></i>
+              <h3>LangGraph Orchestration</h3>
+            </div>
+            <p>State Graphs, MemorySaver Checkpointers, Interrupts (HITL), Custom Reducers (`operator.add`), Parallel Edges.</p>
+            <div class="skill-tags">
+              <span class="tag">LangGraph</span>
+              <span class="tag">LangChain</span>
+              <span class="tag">HITL Checkpoints</span>
+              <span class="tag">MCP Domain Routing</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass" data-category="agentic">
+            <div class="skill-card-header">
+              <i class="fa-solid fa-network-wired skill-icon text-accent"></i>
+              <h3>Autonomous Multi-Agent Networks</h3>
+            </div>
+            <p>Self-healing code execution loops, parallel Map-Reduce research networks, long-term memory syncing.</p>
+            <div class="skill-tags">
+              <span class="tag">Multi-Agent Systems</span>
+              <span class="tag">Self-Correction</span>
+              <span class="tag">LangSmith Tracing</span>
+            </div>
+          </div>
+
+          <!-- Computer Vision -->
+          <div class="skill-card glass" data-category="vision">
+            <div class="skill-card-header">
+              <i class="fa-solid fa-eye skill-icon text-accent"></i>
+              <h3>Detection & Segmentation</h3>
+            </div>
+            <p>YOLO, Segment Anything 2 (SAM-2), FaceNet embedding extraction, EfficientNet backbones, Image Segmentation.</p>
+            <div class="skill-tags">
+              <span class="tag">YOLO</span>
+              <span class="tag">SAM-2</span>
+              <span class="tag">FaceNet</span>
+              <span class="tag">EfficientNet</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass" data-category="vision">
+            <div class="skill-card-header">
+              <i class="fa-solid fa-magnifying-glass-chart skill-icon text-accent"></i>
+              <h3>Explainable AI & Vector Search</h3>
+            </div>
+            <p>GradCAM heatmaps, SIFT keypoint overlay descriptors, FAISS vector indexing (31k+ embeddings) for real-time verification.</p>
+            <div class="skill-tags">
+              <span class="tag">GradCAM</span>
+              <span class="tag">SIFT Descriptors</span>
+              <span class="tag">FAISS</span>
+              <span class="tag">Cross-Attention</span>
+            </div>
+          </div>
+
+          <!-- Deep Learning & MLOps -->
+          <div class="skill-card glass" data-category="ml">
+            <div class="skill-card-header">
+              <i class="fa-solid fa-brain skill-icon text-accent"></i>
+              <h3>Deep Learning & Fine-Tuning</h3>
+            </div>
+            <p>CNNs, Transformers, Contrastive Learning, LoRA Fine-Tuning (Phi-3.5-mini-instruct), PyTorch, TensorFlow.</p>
+            <div class="skill-tags">
+              <span class="tag">PyTorch</span>
+              <span class="tag">TensorFlow</span>
+              <span class="tag">LoRA</span>
+              <span class="tag">Phi-3.5</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass" data-category="ml">
+            <div class="skill-card-header">
+              <i class="fa-solid fa-server skill-icon text-accent"></i>
+              <h3>LLM Observability & MLOps</h3>
+            </div>
+            <p>LangSmith latency & token tracking, FastAPI microservices, Docker containerization, Streamlit, Hugging Face Spaces.</p>
+            <div class="skill-tags">
+              <span class="tag">LangSmith</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">HuggingFace</span>
+            </div>
+          </div>
+
+          <!-- Languages & Cloud -->
+          <div class="skill-card glass" data-category="languages">
+            <div class="skill-card-header">
+              <i class="fa-solid fa-cloud skill-icon text-accent"></i>
+              <h3>AWS Cloud Architecture</h3>
+            </div>
+            <p>AWS Fargate, Application Load Balancers (ALB), DynamoDB, CloudWatch monitoring, CloudFormation, IAM least-privilege security.</p>
+            <div class="skill-tags">
+              <span class="tag">AWS Fargate</span>
+              <span class="tag">DynamoDB</span>
+              <span class="tag">ALB</span>
+              <span class="tag">CloudWatch</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass" data-category="languages">
+            <div class="skill-card-header">
+              <i class="fa-solid fa-code skill-icon text-accent"></i>
+              <h3>Languages & Tooling</h3>
+            </div>
+            <p>Python, Dart/Flutter, C#, F#, Java, C, SQL, Git, Linux command line.</p>
+            <div class="skill-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Dart / Flutter</span>
+              <span class="tag">Java</span>
+              <span class="tag">C# / F#</span>
+              <span class="tag">SQL</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- WORK EXPERIENCE TIMELINE -->
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag"><i class="fa-solid fa-briefcase"></i> Professional Path</span>
+          <h2 class="section-title">Work & <span class="gradient-text">Engineering Internships</span></h2>
+          <p class="section-subtitle">Demonstrated record of deploying autonomous agents, ML pipelines, and leading technical instruction.</p>
+        </div>
+
+        <div class="timeline">
+
+          <!-- Item 1: 7Bots.AI -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-role">Agentic AI Engineer Intern</h3>
+                  <span class="exp-company"><i class="fa-solid fa-building"></i> 7Bots.AI</span>
+                </div>
+                <span class="exp-date badge-date">07/2026 – 08/2026</span>
+              </div>
+              <ul class="exp-bullets">
+                <li><strong>Architected Multi-Agent Enterprise Systems:</strong> Developed and deployed 4 production-grade agentic workflows in LangGraph incorporating Human-in-the-Loop (HITL) checkpoints, custom state reducers (`operator.add`), and MCP domain routing.</li>
+                <li><strong>Built B2B & IoT Workflows:</strong> Engineered a B2B Sales Assistant with manager authorization pause-and-resume loops alongside an Ambient Smart Home Coordinator with semantic safety auditing and persistent long-term memory syncing.</li>
+                <li><strong>Self-Healing Code & Deep Research Networks:</strong> Created a multi-agent Deep Research system using parallel Map-Reduce architectures and an autonomous CodeWriter Agent capable of running unit tests in a sandboxed loop, catching tracebacks, and self-correcting buggy code until passing.</li>
+                <li><strong>End-to-End Observability & Deployment:</strong> Containerized and deployed live agent simulators to Hugging Face Spaces with Gradio UIs; traced 20+ graph nodes, memory states, latency, and token consumption using LangSmith.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 2: DEPI Microsoft Track -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-role">Microsoft Machine Learning Engineer Track Trainee</h3>
+                  <span class="exp-company"><i class="fa-solid fa-building"></i> DEPI (Digital Egypt Pioneers Initiative)</span>
+                </div>
+                <span class="exp-date badge-date">07/2025 – 01/2026</span>
+              </div>
+              <ul class="exp-bullets">
+                <li>Underwent intensive project-based training in an advanced ML engineering track partnered with Microsoft.</li>
+                <li>Applied deep learning frameworks (TensorFlow/PyTorch) to specialized Computer Vision and NLP domains.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 3: IEEE Instructor -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-role">AI Instructor</h3>
+                  <span class="exp-company"><i class="fa-solid fa-chalkboard-user"></i> IEEE Banha University Branch</span>
+                </div>
+                <span class="exp-date badge-date">08/2025 – 09/2025</span>
+              </div>
+              <ul class="exp-bullets">
+                <li>Designed the "AI Camp 2025" curriculum, instructing participants on foundational and advanced Computer Vision & Machine Learning concepts.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 4: GTC -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-role">Machine Learning Intern</h3>
+                  <span class="exp-company"><i class="fa-solid fa-building"></i> GTC (Genius Technology Center)</span>
+                </div>
+                <span class="exp-date badge-date">09/2025 – 10/2025</span>
+              </div>
+              <ul class="exp-bullets">
+                <li>Contributed to full ML model lifecycle: data preprocessing, feature engineering, and model training.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 5: Neurotrix & ITI & CIB -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-role">Foundational ML & AI Internships</h3>
+                  <span class="exp-company"><i class="fa-solid fa-building-columns"></i> Neurotrix | ITI Cairo University | CIB Egypt</span>
+                </div>
+                <span class="exp-date badge-date">2023 – 2024</span>
+              </div>
+              <ul class="exp-bullets">
+                <li><strong>Neurotrix ML Intern:</strong> Data analysis, preprocessing, and training preparation.</li>
+                <li><strong>ITI AI Summer Internship:</strong> Real-world AI use cases and model development.</li>
+                <li><strong>CIB Egypt Internship:</strong> Digital banking innovation, cybersecurity, AI, and data science.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- TECHNICAL PROJECTS SHOWCASE -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag"><i class="fa-solid fa-cubes"></i> Portfolio Highlights</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Technical Projects</span></h2>
+          <p class="section-subtitle">Real-world AI implementations spanning fine-grained vision, agentic systems, and cloud backends.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1: TimeLens -->
+          <div class="project-card glass">
+            <div class="project-banner">
+              <div class="project-category-badge">Graduation Project • Senior Year</div>
+              <i class="fa-solid fa-vr-cardboard project-icon"></i>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">TimeLens: AI-Powered AR Museum Guide</h3>
+              <p class="project-desc">
+                Architected a hybrid CNN-SIFT Cross-Attention Transformer pipeline achieving <strong>98% accuracy</strong> 
+                for fine-grained artifact classification. Built real-time YOLO + SAM-2 verification with FAISS vector search 
+                (31k+ embeddings) deployed via FastAPI & Docker on Hugging Face with a Flutter AR app.
+              </p>
+              <div class="project-tech-stack">
+                <span>CNN-SIFT</span>
+                <span>YOLO</span>
+                <span>SAM-2</span>
+                <span>FAISS (31k)</span>
+                <span>FastAPI</span>
+                <span>Flutter AR</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-sm btn-primary open-modal-btn" data-modal="timelens-modal">
+                  <i class="fa-solid fa-circle-info"></i> Architecture Specs
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: EcoTexture AI -->
+          <div class="project-card glass">
+            <div class="project-banner">
+              <div class="project-category-badge">Published Paper • IUGRC 10</div>
+              <i class="fa-solid fa-recycle project-icon"></i>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">EcoTexture AI: Explainable Waste Sorting</h3>
+              <p class="project-desc">
+                Developed an explainable AI system for 12 waste categories fusing EfficientNetB0 with SIFT texture 
+                descriptors via Cross-Attention. Implemented GradCAM heatmaps and SIFT overlays for visual transparency in AI reasoning.
+                Accepted & published at IUGRC 10 (Military Technical College).
+              </p>
+              <div class="project-tech-stack">
+                <span>EfficientNetB0</span>
+                <span>SIFT Fusion</span>
+                <span>GradCAM</span>
+                <span>Streamlit</span>
+                <span>Published Research</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-sm btn-primary open-modal-btn" data-modal="ecotexture-modal">
+                  <i class="fa-solid fa-circle-info"></i> Architecture Specs
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: CandidateLens -->
+          <div class="project-card glass">
+            <div class="project-banner">
+              <div class="project-category-badge">Cloud MLOps • AWS</div>
+              <i class="fa-solid fa-file-invoice project-icon"></i>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">CandidateLens: AI Resume Extraction</h3>
+              <p class="project-desc">
+                Automated structured extraction of 10 entity types from resumes using a fine-tuned LoRA Adapter on 
+                <strong>Phi-3.5-mini-instruct</strong>. Architected AWS cloud deployment utilizing Fargate, ALB, DynamoDB, 
+                and CloudWatch with IAM least-privilege security.
+              </p>
+              <div class="project-tech-stack">
+                <span>Phi-3.5-mini</span>
+                <span>LoRA Adapter</span>
+                <span>AWS Fargate</span>
+                <span>DynamoDB</span>
+                <span>JSON Schema</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-sm btn-primary open-modal-btn" data-modal="candidatelens-modal">
+                  <i class="fa-solid fa-circle-info"></i> Architecture Specs
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: Facial Recognition MLOps -->
+          <div class="project-card glass">
+            <div class="project-banner">
+              <div class="project-category-badge">MLOps & Biometrics</div>
+              <i class="fa-solid fa-user-shield project-icon"></i>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Facial Recognition & MLOps System</h3>
+              <p class="project-desc">
+                Engineered a full-scale recognition system using FaceNet for feature extraction and vector embedding. 
+                Managed complete lifecycle: automated data ingestion, model validation, containerized deployment, and continuous MLOps monitoring.
+              </p>
+              <div class="project-tech-stack">
+                <span>FaceNet</span>
+                <span>OpenCV</span>
+                <span>Docker</span>
+                <span>MLOps Pipeline</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-sm btn-primary open-modal-btn" data-modal="facenet-modal">
+                  <i class="fa-solid fa-circle-info"></i> Architecture Specs
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5: Data Leakage Contribution Model -->
+          <div class="project-card glass">
+            <div class="project-banner">
+              <div class="project-category-badge">Research Paper • In Peer Review</div>
+              <i class="fa-solid fa-shield-virus project-icon"></i>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Data Leakage Contribution Model</h3>
+              <p class="project-desc">
+                Developing a specialized framework focused on detecting and mitigating data leakage across complex machine learning pipelines 
+                to guarantee model generalization, preventing overfit artifacts, and safeguarding cross-validation integrity.
+              </p>
+              <div class="project-tech-stack">
+                <span>Data Leakage Mitigation</span>
+                <span>Pipeline Audit</span>
+                <span>Statistical Validation</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-sm btn-primary open-modal-btn" data-modal="dataleakage-modal">
+                  <i class="fa-solid fa-circle-info"></i> Architecture Specs
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6: University Timetabling & Agriculture -->
+          <div class="project-card glass">
+            <div class="project-banner">
+              <div class="project-category-badge">Algorithms & Optimization</div>
+              <i class="fa-solid fa-calculator project-icon"></i>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Timetabling Optimization & Crop Prediction</h3>
+              <p class="project-desc">
+                Automated university schedule generation using <strong>Particle Swarm Optimization (PSO)</strong> and Genetic Algorithms. 
+                Built multi-class predictive modeling for agriculture predicting crop types based on soil/climate features.
+              </p>
+              <div class="project-tech-stack">
+                <span>PSO</span>
+                <span>Genetic Algorithms</span>
+                <span>Multi-class ML</span>
+                <span>Scikit-Learn</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-sm btn-primary open-modal-btn" data-modal="optimization-modal">
+                  <i class="fa-solid fa-circle-info"></i> Architecture Specs
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PUBLICATIONS & RESEARCH -->
+    <section id="publications" class="section publications-section">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag"><i class="fa-solid fa-book-journal-whills"></i> Research Contributions</span>
+          <h2 class="section-title">Publications & <span class="gradient-text">Academic Papers</span></h2>
+          <p class="section-subtitle">Peer-reviewed literature and ongoing research in computer vision and ML pipeline integrity.</p>
+        </div>
+
+        <div class="publications-grid">
+
+          <div class="pub-card glass">
+            <div class="pub-badge green"><i class="fa-solid fa-check-circle"></i> Published</div>
+            <h3 class="pub-title">EcoTexture AI: Texture-Aware Cross-Modal Attention Fusion for Parameter-Efficient Waste Classification</h3>
+            <p class="pub-venue"><i class="fa-solid fa-landmark"></i> 10th International Undergraduate Research Conference (IUGRC 10), Military Technical College (MTC)</p>
+            <p class="pub-authors"><strong>Malak Alaa Mohamed</strong> et al.</p>
+            <p class="pub-abstract">
+              Introduces a hybrid architecture fusing CNN semantic feature maps with local SIFT texture descriptors using Cross-Attention mechanisms. 
+              Demonstrates state-of-the-art accuracy on 12 waste categories while reducing overall model parameter footprint and providing visual GradCAM heatmaps.
+            </p>
+            <div class="pub-actions">
+              <span class="pub-tag">Cross-Modal Attention</span>
+              <span class="pub-tag">EfficientNet</span>
+              <span class="pub-tag">IUGRC 10</span>
+            </div>
+          </div>
+
+          <div class="pub-card glass">
+            <div class="pub-badge yellow"><i class="fa-solid fa-hourglass-half"></i> In Peer Review</div>
+            <h3 class="pub-title">Data Leakage Contribution Model: A Framework for Integrity Auditing in ML Pipelines</h3>
+            <p class="pub-venue"><i class="fa-solid fa-flask"></i> Targeted Journal / Conference Track (Under Review)</p>
+            <p class="pub-authors"><strong>Malak Alaa Mohamed</strong></p>
+            <p class="pub-abstract">
+              Proposes a novel quantification framework for detecting hidden temporal and feature data leakage across automated ML preprocessing and feature engineering steps, providing automated validation metrics.
+            </p>
+            <div class="pub-actions">
+              <span class="pub-tag">ML Integrity</span>
+              <span class="pub-tag">Data Leakage</span>
+              <span class="pub-tag">Validation Metrics</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CERTIFICATIONS & HONORS -->
+    <section id="certifications" class="section certs-section">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag"><i class="fa-solid fa-certificate"></i> Verified Credentials</span>
+          <h2 class="section-title">Certificates & <span class="gradient-text">Specializations</span></h2>
+          <p class="section-subtitle">Continuous learning across Agentic AI, Cloud, Deep Learning, Software Engineering, and Databases.</p>
+        </div>
+
+        <div class="certs-grid">
+
+          <!-- LangChain Academy -->
+          <div class="cert-card glass">
+            <div class="cert-icon-wrap"><i class="fa-solid fa-brain text-accent"></i></div>
+            <div class="cert-info">
+              <h4>LangChain Academy</h4>
+              <p class="cert-name">Agentic AI Foundations: Intro to Deep Agents</p>
+              <p class="cert-sub">Ambient Agents with LangGraph Project • LangGraph & LangSmith Essentials</p>
+            </div>
+          </div>
+
+          <!-- DataCamp ML & Python -->
+          <div class="cert-card glass">
+            <div class="cert-icon-wrap"><i class="fa-solid fa-laptop-code text-accent"></i></div>
+            <div class="cert-info">
+              <h4>DataCamp</h4>
+              <p class="cert-name">Supervised Learning with Scikit-Learn</p>
+              <p class="cert-sub">Tree-Based Models in Python • Intermediate & Intro Python for Developers (2025)</p>
+            </div>
+          </div>
+
+          <!-- Oracle Java & DB -->
+          <div class="cert-card glass">
+            <div class="cert-icon-wrap"><i class="fa-solid fa-database text-accent"></i></div>
+            <div class="cert-info">
+              <h4>Oracle & LinkedIn Learning</h4>
+              <p class="cert-name">Java SE 8 Programmer (1Z0-808) Prep</p>
+              <p class="cert-sub">Oracle Java Series • Object-Oriented Programming in Java • Databases Fundamentals</p>
+            </div>
+          </div>
+
+          <!-- Meta Front-End -->
+          <div class="cert-card glass">
+            <div class="cert-icon-wrap"><i class="fa-brands fa-meta text-accent"></i></div>
+            <div class="cert-info">
+              <h4>Meta</h4>
+              <p class="cert-name">Intro to Front-End Development</p>
+              <p class="cert-sub">Programming with JavaScript</p>
+            </div>
+          </div>
+
+          <!-- SAS Data Literacy -->
+          <div class="cert-card glass">
+            <div class="cert-icon-wrap"><i class="fa-solid fa-chart-line text-accent"></i></div>
+            <div class="cert-info">
+              <h4>SAS</h4>
+              <p class="cert-name">Data Literacy in Practice & Essentials</p>
+              <p class="cert-sub">Quantitative Data Analysis & Decision Making</p>
+            </div>
+          </div>
+
+          <!-- Award -->
+          <div class="cert-card glass award-card">
+            <div class="cert-icon-wrap"><i class="fa-solid fa-trophy text-gold"></i></div>
+            <div class="cert-info">
+              <h4>LinkedIn Competition Winner</h4>
+              <p class="cert-name">Smart Village On-Site Honor (07/2023)</p>
+              <p class="cert-sub">Awarded top project honors at Smart Village event.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-box glass">
+          <div class="contact-header center">
+            <span class="section-tag"><i class="fa-solid fa-envelope-open-text"></i> Get In Touch</span>
+            <h2 class="section-title">Let's Build <span class="gradient-text">Next-Gen AI</span> Together</h2>
+            <p class="section-subtitle">Open for full-time AI Engineer, Agentic Systems Developer, and Computer Vision Research roles worldwide.</p>
+          </div>
+
+          <div class="contact-content-grid">
+            <div class="contact-info-list">
+              <div class="c-info-item">
+                <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <span class="c-label">Direct Email</span>
+                  <a href="mailto:loka.lolo2004@gmail.com" class="c-value">loka.lolo2004@gmail.com</a>
+                  <button class="copy-btn" id="copy-email-btn" title="Copy Email"><i class="fa-regular fa-copy"></i></button>
+                </div>
+              </div>
+
+              <div class="c-info-item">
+                <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <span class="c-label">Phone</span>
+                  <a href="tel:+201015382100" class="c-value">+20 101 538 2100</a>
+                </div>
+              </div>
+
+              <div class="c-info-item">
+                <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <span class="c-label">Location</span>
+                  <span class="c-value">Cairo, Egypt (Open to Remote & Relocation)</span>
+                </div>
+              </div>
+
+              <div class="c-socials-row">
+                <a href="https://linkedin.com" target="_blank" rel="noopener" class="btn btn-secondary btn-sm"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-secondary btn-sm"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="https://scholar.google.com" target="_blank" rel="noopener" class="btn btn-secondary btn-sm"><i class="fa-solid fa-graduation-cap"></i> Scholar</a>
+              </div>
+            </div>
+
+            <!-- Direct Quick Message Form -->
+            <form class="contact-form" id="contact-form" action="https://formspree.io/f/loka.lolo2004@gmail.com" method="POST">
+              <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="Dr. Alex Rivera" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Your Email</label>
+                <input type="email" id="contact-email" name="email" placeholder="alex@ai-tech.com" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="4" placeholder="Hi Malak, we reviewed your Agentic AI & Computer Vision work and would like to discuss..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg full-width">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>© 2026 <strong>Malak Alaa Mohamed</strong>. All Rights Reserved. Built for high performance & free static deployment.</p>
+      <div class="footer-links">
+        <a href="#hero">Back to Top <i class="fa-solid fa-arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- MODALS FOR PROJECT SPECIFICATIONS -->
+
+  <!-- TimeLens Modal -->
+  <div class="modal" id="timelens-modal">
+    <div class="modal-content glass">
+      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <h3>TimeLens: AI-Powered AR Museum Guide</h3>
+      <span class="badge-modal">Senior Graduation Project • 98% Accuracy</span>
+      <div class="modal-body">
+        <h4>System Architecture</h4>
+        <ul>
+          <li><strong>Cross-Attention Transformer Backbone:</strong> Combines EfficientNet Deep Feature representations with SIFT local scale-invariant keypoints to handle extreme variations in museum lighting and viewing angles.</li>
+          <li><strong>FAISS Vector Database:</strong> Pre-computed 31,000+ artifact embeddings for sub-millisecond similarity retrieval when resolving ambiguous classes.</li>
+          <li><strong>YOLO + SAM-2 Real-Time Detection:</strong> Segment Anything 2 segments complex artifact contours in real time on mobile AR viewports.</li>
+          <li><strong>Deployment Stack:</strong> FastAPI microservices containerized via Docker on Hugging Face Spaces + Flutter AR client with bilingual text-to-speech.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- EcoTexture Modal -->
+  <div class="modal" id="ecotexture-modal">
+    <div class="modal-content glass">
+      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <h3>EcoTexture AI: Explainable Hybrid Waste Sorting</h3>
+      <span class="badge-modal">Published Paper at IUGRC 10 (MTC)</span>
+      <div class="modal-body">
+        <h4>System Architecture & Impact</h4>
+        <ul>
+          <li><strong>Texture-Aware Fusion:</strong> Fuses SIFT texture descriptors with EfficientNetB0 feature maps via Cross-Attention mechanisms.</li>
+          <li><strong>Explainable AI (XAI):</strong> Integrates GradCAM heatmaps and SIFT keypoint overlays directly on the stream UI to visually justify classification rationale to users.</li>
+          <li><strong>National Outreach:</strong> Deployed bilingual Streamlit app targeted at 125,000 students across Egyptian national recycling education initiatives.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- CandidateLens Modal -->
+  <div class="modal" id="candidatelens-modal">
+    <div class="modal-content glass">
+      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <h3>CandidateLens: AI Resume Information Extraction System</h3>
+      <span class="badge-modal">AWS Cloud Architecture & LoRA Fine-Tuning</span>
+      <div class="modal-body">
+        <h4>System Architecture</h4>
+        <ul>
+          <li><strong>LoRA Fine-Tuned LLM:</strong> Fine-tuned Phi-3.5-mini-instruct with low-rank adaptation to parse 10 entity types into validated JSON schemas.</li>
+          <li><strong>AWS Production Backend:</strong> Deployed on AWS Fargate behind an Application Load Balancer (ALB) with DynamoDB persistent storage and CloudWatch telemetry.</li>
+          <li><strong>Security & Enterprise Workflow:</strong> Enforced IAM least-privilege policies and built a high-performance Streamlit frontend for instant candidate screening.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- FaceNet Modal -->
+  <div class="modal" id="facenet-modal">
+    <div class="modal-content glass">
+      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <h3>Facial Recognition & MLOps System</h3>
+      <span class="badge-modal">End-to-End MLOps Pipeline</span>
+      <div class="modal-body">
+        <h4>System Architecture</h4>
+        <ul>
+          <li><strong>Embedding Pipeline:</strong> FaceNet architecture producing 128-d / 512-d normalized face embeddings with Euclidean & Cosine distance metrics.</li>
+          <li><strong>MLOps Lifecycle:</strong> Complete automated pipeline covering data ingestion, augmentation, model training, containerization, and continuous monitoring.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Data Leakage Modal -->
+  <div class="modal" id="dataleakage-modal">
+    <div class="modal-content glass">
+      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <h3>Data Leakage Contribution Model</h3>
+      <span class="badge-modal">Research Paper in Peer Review</span>
+      <div class="modal-body">
+        <h4>Research Highlights</h4>
+        <ul>
+          <li>Specialized audit framework to detect temporal and target data leakage during feature preprocessing in automated ML workflows.</li>
+          <li>Guarantees strict train/test split isolation and prevents inflated cross-validation metrics.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Optimization Modal -->
+  <div class="modal" id="optimization-modal">
+    <div class="modal-content glass">
+      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <h3>University Timetabling & Predictive Agriculture</h3>
+      <span class="badge-modal">Genetic Algorithms & Swarm Intelligence</span>
+      <div class="modal-body">
+        <h4>System Highlights</h4>
+        <ul>
+          <li><strong>Timetabling:</strong> Particle Swarm Optimization (PSO) combined with Genetic Algorithms (GA) to solve complex NP-hard scheduling constraints.</li>
+          <li><strong>Agriculture Prediction:</strong> Multi-class soil and climate prediction algorithms using Scikit-Learn tree ensembles.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESUME VIEW / DOWNLOAD MODAL -->
+  <div class="modal" id="resume-view-modal">
+    <div class="modal-content glass resume-modal-box">
+      <button class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="resume-modal-header">
+        <h3><i class="fa-solid fa-file-word text-accent"></i> Malak Alaa Mohamed — Interactive Resume</h3>
+        <div class="resume-modal-actions">
+          <a href="https://docs.google.com/document/d/17u-4mIO0RpXJbKDZyb9JHQlyvmeFQ3-h/edit?usp=sharing&ouid=107271047444058788011&rtpof=true&sd=true" target="_blank" rel="noopener" class="btn btn-sm btn-primary">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Google Doc
+          </a>
+        </div>
+      </div>
+      <div class="resume-preview-body" id="resume-print-area" style="text-align: center; padding: 3rem 1.5rem;">
+        <h4 style="font-size: 1.2rem; color: #0f172a; margin-bottom: 1rem;">View & Edit Live Resume on Google Docs</h4>
+        <p style="color: #475569; margin-bottom: 2rem; max-width: 500px; margin-left: auto; margin-right: auto;">
+          Click the button below to open Malak's interactive Google Document in a new tab.
+        </p>
+        <a href="https://docs.google.com/document/d/17u-4mIO0RpXJbKDZyb9JHQlyvmeFQ3-h/edit?usp=sharing&ouid=107271047444058788011&rtpof=true&sd=true" target="_blank" rel="noopener" class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-file-word"></i> Open Google Doc Resume
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- JavaScript Bundles -->
+  <script src="js/canvas.js"></script>
+  <script src="js/agent-simulator.js"></script>
+  <script src="js/vision-demo.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
